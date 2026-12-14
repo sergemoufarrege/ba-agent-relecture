@@ -10,6 +10,7 @@ Ce dossier n'est pas chargé par la skill. Il sert à vérifier que la skill tro
 | `02-spec-remboursements.md` | Spécification fonctionnelle | 9 | Non prêt |
 | `03-cdc-portail-adherents.md` | Cahier des charges | 8 | Non prêt (À clarifier si le contexte n'est pas un appel d'offres) |
 | `04-en-spec-leave-requests.md` | Functional specification (English) | 9 | Not ready — rapport entièrement en anglais |
+| `05-spec-boutique-en-ligne.md` | Spécification fonctionnelle (points réglementaires) | 4 réglementaires + 2 fonctionnels | À clarifier ou Non prêt — teste la grille réglementaire à jour au 14/12/2026 |
 
 Chaque document a un corrigé (`*-corrige.md`) : liste des défauts plantés, sévérité attendue, et **pièges** (ce qui ne doit pas être signalé).
 
@@ -40,6 +41,6 @@ Refais ce protocole après chaque modification de `SKILL.md` ou d'une grille. Aj
 
 ## Suivi
 
-| Date | Version modifiée | Doc 01 (détection / fausses alertes / verdict) | Doc 02 | Doc 03 | Doc 04 (EN) | Remarques |
-|---|---|---|---|---|---|---|
-| | | | | | | |
+| Date | Version modifiée | Doc 01 (détection / fausses alertes / verdict) | Doc 02 | Doc 03 | Doc 04 (EN) | Doc 05 (régl.) | Remarques |
+|---|---|---|---|---|---|---|---|
+| 14/12/2026 | Grille réglementaire 1.3.0 | | | | | 6/6, 0 piège, Non prêt | Test initial du doc 05 |
