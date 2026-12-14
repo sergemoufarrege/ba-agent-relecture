@@ -42,7 +42,7 @@ Menus change often; labels below are indicative.
 ## Good to know
 
 - The method, checklists and verdict rule work the same everywhere. Producing a Word report or comments in your file depends on what the assistant can do with files; otherwise the report appears in the chat.
-- Results can vary between assistants. Check with the test documents in `evals/` (document 04 is in English) before rolling out to a team.
+- Results can vary between assistants. Test it on a few of your own documents before rolling out to a team.
 - Only submit documents your organisation allows you to process with that assistant.
 
 ---
@@ -89,5 +89,5 @@ Les menus changent souvent : les intitulés ci-dessous sont indicatifs.
 ### Bon à savoir
 
 - La méthode, les grilles et la règle de verdict fonctionnent partout. La production d'un rapport Word ou de commentaires dans votre fichier dépend de ce que l'assistant sait faire avec les fichiers ; sinon, le rapport s'affiche dans la conversation.
-- Les résultats peuvent varier d'un assistant à l'autre. Vérifiez avec les documents de test du dossier `evals/` (le document 04 est en anglais) avant de déployer à une équipe.
+- Les résultats peuvent varier d'un assistant à l'autre. Testez-le sur quelques-uns de vos documents avant de déployer à une équipe.
 - Ne soumettez que des documents que votre organisation autorise à traiter avec cet assistant.

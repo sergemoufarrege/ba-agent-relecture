@@ -38,10 +38,6 @@ The report is delivered as a document. If you provide a Word file and ask for it
 
 The instructions and checklists are written in French; they apply equally to English documents.
 
-## Measuring quality
-
-The `evals/` folder contains four documents (three in French, one in English) with deliberately planted defects, their answer keys and a test protocol. Re-run them after any change to the checklists.
-
 ## Data handling
 
 The plugin contains only text instructions and checklists. It runs no scripts, calls no external service and sends no data anywhere other than your conversation with Claude. Regulatory points are a reminder, not legal advice. See the [privacy policy](https://github.com/sergemoufarrege/ba-agent-relecture/blob/main/PRIVACY.md).
@@ -87,10 +83,6 @@ Le rapport est livré sous forme de document. Si vous fournissez un fichier Word
 
 - `skills/relecture-spec-ba/fiche-projet-modele.md` : le contexte d'un projet (glossaire, acteurs, systèmes, décisions), pour ne pas le redonner à chaque relecture.
 - `skills/relecture-spec-ba/referentiel-organisation.md` : vos modèles, conventions et règles internes, qui s'ajoutent aux grilles et priment sur elles.
-
-### Mesurer la qualité
-
-Le dossier `evals/` contient quatre documents (trois en français, un en anglais) avec des défauts volontairement plantés, leurs corrigés et un protocole de test. Rejouez-les après toute modification des grilles.
 
 ### Données et fonctionnement
 
