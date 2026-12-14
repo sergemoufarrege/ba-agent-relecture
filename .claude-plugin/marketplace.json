@@ -1,0 +1,14 @@
+{
+  "name": "ba-agent",
+  "description": "BA Agent — relecture de documents fonctionnels / functional spec review",
+  "owner": {
+    "name": "Serge Moufarrege"
+  },
+  "plugins": [
+    {
+      "name": "ba-agent-relecture",
+      "source": "./",
+      "description": "Relit user stories, spécifications fonctionnelles, use cases et cahiers des charges avant remise. Reviews functional documents before hand-off. FR / EN."
+    }
+  ]
+}

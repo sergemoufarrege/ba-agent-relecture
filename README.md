@@ -21,9 +21,10 @@ The report is delivered as a document. If you provide a Word file and ask for it
 
 ## Installation
 
-- **Claude app**: add the plugin from the plugin directory by searching for "BA Agent".
+- **Claude app, with automatic updates (recommended)**: in **Customize → Plugins**, select **Add marketplace**, enter `sergemoufarrege/ba-agent-relecture`, install **ba-agent-relecture**, then turn on **Sync automatically** (or use **Check for updates**). New versions published here then reach you without re-uploading anything.
+- **Claude app, from the directory**: add the plugin from the plugin directory by searching for "BA Agent".
 - **Skill only**: [download `relecture-spec-ba.zip`](https://github.com/sergemoufarrege/ba-agent-relecture/raw/main/download/relecture-spec-ba.zip) and upload it in the Claude app settings, Skills section. Then attach a spec and ask "review this spec".
-- **Claude Code**: clone this repository and run `claude --plugin-dir ./ba-agent-relecture`.
+- **Claude Code**: `/plugin marketplace add sergemoufarrege/ba-agent-relecture`, then `/plugin install ba-agent-relecture@ba-agent`.
 
 ### Other tools
 
@@ -72,9 +73,10 @@ Le rapport est livré sous forme de document. Si vous fournissez un fichier Word
 
 ### Installation
 
-- **Dans l'app Claude** : ajoutez le plugin depuis le répertoire des plugins, en cherchant « BA Agent ».
+- **Dans l'app Claude, avec mises à jour automatiques (recommandé)** : dans **Personnaliser → Plugins**, choisissez **Ajouter une marketplace** (Add marketplace), saisissez `sergemoufarrege/ba-agent-relecture`, installez **ba-agent-relecture**, puis activez **Synchroniser automatiquement** (Sync automatically) ou utilisez **Rechercher des mises à jour** (Check for updates). Les nouvelles versions publiées ici vous arrivent alors sans rien réimporter.
+- **Dans l'app Claude, depuis le répertoire** : ajoutez le plugin depuis le répertoire des plugins, en cherchant « BA Agent ».
 - **Skill seule** : [téléchargez `relecture-spec-ba.zip`](https://github.com/sergemoufarrege/ba-agent-relecture/raw/main/download/relecture-spec-ba.zip) et importez-le dans les paramètres de l'app Claude, section Skills. Joignez ensuite une spec et demandez « relis cette spec ».
-- **Claude Code** : clonez ce dépôt et lancez `claude --plugin-dir ./ba-agent-relecture`.
+- **Claude Code** : `/plugin marketplace add sergemoufarrege/ba-agent-relecture`, puis `/plugin install ba-agent-relecture@ba-agent`.
 
 #### Autres outils
 
