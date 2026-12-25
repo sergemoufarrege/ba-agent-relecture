@@ -15,16 +15,16 @@ Ces instructions et les grilles sont rédigées en français, mais la skill reli
 
 - **Langue du rapport** : celle de la demande de l'utilisateur. S'il n'a écrit aucune demande (document seul), celle du document. Il peut toujours en demander une autre.
 - **Citations** : toujours dans la langue d'origine du document, sans les traduire.
-- **Rapport en anglais** : utilise les intitulés et libellés anglais du tableau d'équivalences de la section « Format de sortie ». Traduis les points de contrôle que tu cites, mais garde leurs identifiants (`SF-RG2`, `TR-5`, `ORG-3`). N'écris aucune phrase en français dans un rapport en anglais.
+- **Rapport en anglais** : utilise les intitulés et libellés anglais du tableau d'équivalences de la section « Format de sortie ». Traduis les points de contrôle que tu cites, mais garde leurs identifiants (SF-RG2, TR-5, ORG-3). N'écris aucune phrase en français dans un rapport en anglais.
 
 **Correspondance des types de documents :**
 
 | Français | Équivalents anglais fréquents | Grille |
 |---|---|---|
-| User story | User story | `user-story.md` |
-| Spécification fonctionnelle | Functional specification, FSD, functional requirements, system requirements | `spec-fonctionnelle.md` |
-| Use case | Use case, use case specification | `use-case.md` |
-| Cahier des charges | Requirements document, BRD (business requirements document), PRD, RFP / statement of requirements | `cahier-des-charges.md` |
+| User story | User story | user-story.md |
+| Spécification fonctionnelle | Functional specification, FSD, functional requirements, system requirements | spec-fonctionnelle.md |
+| Use case | Use case, use case specification | use-case.md |
+| Cahier des charges | Requirements document, BRD (business requirements document), PRD, RFP / statement of requirements | cahier-des-charges.md |
 
 Un PRD très détaillé, avec des règles de gestion et des comportements précis, se relit avec la grille de spécification fonctionnelle : choisis selon le niveau de détail réel, pas selon le titre.
 
@@ -46,7 +46,7 @@ Avant toute analyse, déduis du document :
 - les acteurs et le destinataire probable (équipe interne, prestataire, appel d'offres) ;
 - la méthodologie probable (agile, cycle en V, hybride).
 
-Si une fiche projet existe (fournie dans la conversation, dans le projet ou par l'utilisateur), utilise-la en priorité ; elle prime sur tes déductions. Le modèle est dans `fiche-projet-modele.md`.
+Si une fiche projet existe (fournie dans la conversation, dans le projet ou par l'utilisateur), utilise-la en priorité ; elle prime sur tes déductions. Le modèle est dans fiche-projet-modele.md.
 
 Affiche ce contexte en 3 lignes maximum au début de ta réponse.
 
@@ -54,15 +54,15 @@ Ne pose des questions **avant** l'analyse que si la réponse changerait le verdi
 
 ### Étape 2 — Charger les grilles
 
-- Lis `grilles/transverse.md` (contrôles communs à tous les documents).
+- Lis grilles/transverse.md (contrôles communs à tous les documents).
 - Lis la grille du type de document :
-  - User Story → `grilles/user-story.md`
-  - Spécification fonctionnelle → `grilles/spec-fonctionnelle.md`
-  - Use Case → `grilles/use-case.md`
-  - Cahier des charges → `grilles/cahier-des-charges.md`
-  - Autre type → uniquement `grilles/transverse.md`
-- Si un secteur régulé est identifié, lis `grilles/reglementaire.md`.
-- Si un référentiel d'organisation est fourni (`referentiel-organisation.md` rempli, ou un document de standards donné par l'utilisateur), ses règles **s'ajoutent** aux grilles et **priment** en cas de conflit.
+  - User Story → grilles/user-story.md
+  - Spécification fonctionnelle → grilles/spec-fonctionnelle.md
+  - Use Case → grilles/use-case.md
+  - Cahier des charges → grilles/cahier-des-charges.md
+  - Autre type → uniquement grilles/transverse.md
+- Si un secteur régulé est identifié, lis grilles/reglementaire.md.
+- Si un référentiel d'organisation est fourni (referentiel-organisation.md rempli, ou un document de standards donné par l'utilisateur), ses règles **s'ajoutent** aux grilles et **priment** en cas de conflit.
 
 ### Étape 3 — Vérifier les éléments structurels
 
@@ -71,7 +71,7 @@ Chaque grille définit des éléments structurels obligatoires. Pour chacun : pr
 ### Étape 4 — Passer les points de contrôle
 
 Parcours chaque point de contrôle de la grille. Pour chaque point non satisfait, crée un constat avec :
-- l'identifiant du point de contrôle (ex. `SF-RG2`) ;
+- l'identifiant du point de contrôle (ex. SF-RG2) ;
 - la sévérité, selon la définition ci-dessous ;
 - la preuve ;
 - l'impact concret pour le destinataire, en une phrase.
@@ -115,48 +115,18 @@ Vérifie que le verdict respecte la règle de l'étape 5.
 
 ## Format de sortie
 
-Réponds dans la langue choisie selon la section « Langue / Language ». Respecte ce format (modèle en français ; équivalences anglaises juste après) :
+Réponds dans la langue choisie selon la section « Langue / Language ». Respecte ce format (libellés en français ; équivalences anglaises juste après).
 
-```
-## Contexte retenu
-[3 lignes max] — Hypothèses : [liste courte, ou « aucune »]
+Le rapport contient les sections suivantes, dans cet ordre, chacune sous un titre de niveau 2 :
 
-## Verdict : [Prêt / À clarifier / Non prêt]
-[Une phrase : la raison principale.] Constats : X bloquants, Y majeurs, Z mineurs.
+1. **Contexte retenu** : 3 lignes maximum, suivies de « Hypothèses : » et d'une liste courte, ou « aucune ».
+2. **Verdict : Prêt**, **Verdict : À clarifier** ou **Verdict : Non prêt** (le verdict fait partie du titre) : une phrase donnant la raison principale, puis « Constats : X bloquants, Y majeurs, Z mineurs. »
+3. **Éléments structurels** : un tableau à trois colonnes, Élément, État et Preuve. L'état vaut ✅ Présent, ⚠️ Partiel ou ❌ Absent. La preuve est une citation entre guillemets, ou « Absent du document ».
+4. **Constats** : quatre sous-sections sous des titres de niveau 3, dans cet ordre : Manques, Contradictions, Ambiguïtés, Cas non couverts. Chacune est un tableau à cinq colonnes : #, Sévérité, Constat, Preuve, Impact. La numérotation est M1, M2… pour les manques, C1, C2… pour les contradictions, A1, A2… pour les ambiguïtés, N1, N2… pour les cas non couverts. Exemple de ligne : M1, Bloquant, le constat, « la citation » (section 2.3), l'impact. Si une catégorie est vide, écris « Aucun constat. »
+5. **Constats conditionnels** : une liste dont chaque point suit le modèle « Si [hypothèse], alors [constat] — Preuve : … — Changerait le verdict : oui/non ».
+6. **Questions au métier** : une question par ligne, précédée de 🔴 (priorité haute), 🟠 (moyenne) ou 🟢 (basse), et suivie entre parenthèses des constats liés, par exemple (→ M1) ou (→ A2, N1).
+7. **Mise à jour de la fiche projet** : seulement si tu as appris du contexte nouveau (glossaire, acteurs, décisions). Sinon, omets la section.
 
-## Éléments structurels
-| Élément | État | Preuve |
-|---|---|---|
-| ... | ✅ Présent / ⚠️ Partiel / ❌ Absent | « citation » ou Absent du document |
-
-## Constats
-### Manques
-| # | Sévérité | Constat | Preuve | Impact |
-|---|---|---|---|---|
-| M1 | Bloquant | ... | « ... » (§2.3) | ... |
-
-### Contradictions
-(même tableau, numérotation C1, C2…)
-
-### Ambiguïtés
-(même tableau, numérotation A1, A2…)
-
-### Cas non couverts
-(même tableau, numérotation N1, N2…)
-
-Si une catégorie est vide, écris « Aucun constat. »
-
-## Constats conditionnels
-- Si [hypothèse], alors [constat] — Preuve : ... — Changerait le verdict : oui/non
-
-## Questions au métier
-🔴 [Question] (→ M1)
-🟠 [Question] (→ A2, N1)
-🟢 [Question] (→ A4)
-
-## Mise à jour de la fiche projet
-[Seulement si tu as appris du contexte nouveau : glossaire, acteurs, décisions. Sinon, omets la section.]
-```
 
 **Équivalences pour un rapport en anglais** (à utiliser telles quelles, pour que les rapports restent comparables) :
 
@@ -213,4 +183,4 @@ Si l'utilisateur le demande, tu peux :
 - refaire une relecture après corrections et indiquer quels constats sont résolus, lesquels restent et lesquels sont nouveaux ;
 - générer ou compléter la fiche projet à partir de documents de contexte (comptes rendus d'ateliers, cahier des charges initial).
 
-Un exemple complet de sortie attendue est dans `exemples/exemple-user-story.md`.
+Un exemple complet de sortie attendue est dans exemples/exemple-user-story.md.

@@ -1,6 +1,6 @@
 # BA Agent — Spec Review / Relecture de specs
 
-**English** · [Français](#français)
+English first, French below.
 
 A senior business analyst reviewer for your functional documents, before they go to developers, testers or a vendor. It flags whatever would force the reader to guess, come back with questions or redo work.
 
@@ -22,20 +22,18 @@ The report is delivered as a document. If you provide a Word file and ask for it
 ## Installation
 
 - **Claude app**: add the plugin from the plugin directory by searching for "BA Agent".
-- **Automatic updates**: in Customize, Plugins, add the marketplace `sergemoufarrege/ba-agent-relecture` and turn on automatic sync.
-- **Skill only**: zip the `skills/relecture-spec-ba` folder and upload it in the app settings, Skills section.
-- **Claude Code**: clone this repository and run `claude --plugin-dir ./ba-agent-relecture`.
+- **Automatic updates**: in Customize, Plugins, add the marketplace sergemoufarrege/ba-agent-relecture and turn on automatic sync.
 
 ## Tailor it to your organisation
 
-- `skills/relecture-spec-ba/fiche-projet-modele.md`: project context (glossary, actors, systems, decisions), so you don't repeat it for every review.
-- `skills/relecture-spec-ba/referentiel-organisation.md`: your templates, conventions and internal rules, which are added to the checklists and take precedence over them.
+- fiche-projet-modele.md (in the skill folder): project context (glossary, actors, systems, decisions), so you don't repeat it for every review.
+- referentiel-organisation.md (in the skill folder): your templates, conventions and internal rules, which are added to the checklists and take precedence over them.
 
 The instructions and checklists are written in French; they apply equally to English documents.
 
 ## Data handling
 
-The plugin contains only text instructions and checklists. It runs no scripts, calls no external service and sends no data anywhere other than your conversation with Claude. Regulatory points are a reminder, not legal advice. See the [privacy policy](https://github.com/sergemoufarrege/ba-agent-relecture/blob/main/PRIVACY.md).
+The plugin contains only text instructions and checklists. It runs no scripts, calls no external service and sends no data anywhere other than your conversation with Claude. Regulatory points are a reminder, not legal advice. See PRIVACY.md in this repository.
 
 ## Licence
 
@@ -65,20 +63,18 @@ Le rapport est livré sous forme de document. Si vous fournissez un fichier Word
 ### Installation
 
 - **Dans l'app Claude** : ajoutez le plugin depuis le répertoire des plugins, en cherchant « BA Agent ».
-- **Mises à jour automatiques** : dans Personnaliser, Plugins, ajoutez la marketplace `sergemoufarrege/ba-agent-relecture` et activez la synchronisation automatique.
-- **Skill seule** : zippez le dossier `skills/relecture-spec-ba` et importez-le dans les paramètres de l'app, section skills.
-- **Claude Code** : clonez ce dépôt et lancez `claude --plugin-dir ./ba-agent-relecture`.
+- **Mises à jour automatiques** : dans Personnaliser, Plugins, ajoutez la marketplace sergemoufarrege/ba-agent-relecture et activez la synchronisation automatique.
 
 ### Adapter à votre organisation
 
-- `skills/relecture-spec-ba/fiche-projet-modele.md` : le contexte d'un projet (glossaire, acteurs, systèmes, décisions), pour ne pas le redonner à chaque relecture.
-- `skills/relecture-spec-ba/referentiel-organisation.md` : vos modèles, conventions et règles internes, qui s'ajoutent aux grilles et priment sur elles.
+- fiche-projet-modele.md (dans le dossier de la skill) : le contexte d'un projet (glossaire, acteurs, systèmes, décisions), pour ne pas le redonner à chaque relecture.
+- referentiel-organisation.md (dans le dossier de la skill) : vos modèles, conventions et règles internes, qui s'ajoutent aux grilles et priment sur elles.
 
 ### Données et fonctionnement
 
 Le plugin ne contient que des instructions et des grilles en texte. Il n'exécute aucun script, n'appelle aucun service externe et n'envoie aucune donnée ailleurs que dans votre conversation avec Claude. Les points réglementaires sont un aide-mémoire et ne constituent pas un avis juridique.
 
-**Privacy / Confidentialité :** [politique de confidentialité](https://github.com/sergemoufarrege/ba-agent-relecture/blob/main/PRIVACY.md)
+Politique de confidentialité : voir PRIVACY.md dans ce dépôt.
 
 ### Licence
 

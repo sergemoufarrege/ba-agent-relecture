@@ -2,7 +2,7 @@
 
 Ce fichier permet d'adapter la relecture aux standards d'une organisation. **Laisse-le vide** pour utiliser seulement les grilles génériques.
 
-Quand il est rempli, ses règles s'ajoutent aux grilles et priment en cas de conflit. Chaque règle reçoit un identifiant `ORG-…` et apparaît comme n'importe quel point de contrôle dans les constats.
+Quand il est rempli, ses règles s'ajoutent aux grilles et priment en cas de conflit. Chaque règle reçoit un identifiant ORG-… et apparaît comme n'importe quel point de contrôle dans les constats.
 
 ---
 
