@@ -1,81 +1,25 @@
 # BA Agent — Spec Review / Relecture de specs
 
-English first, French below.
+## English
 
-A senior business analyst reviewer for your functional documents, before they go to developers, testers or a vendor. It flags whatever would force the reader to guess, come back with questions or redo work.
+Reviews functional documents before hand-off: user stories, functional specifications, use cases and requirements documents (BRD, RFP). Attach a document and ask "review this spec".
 
-Works in **English and French**: the report follows the language of your request.
+The report gives the context and assumptions, a readiness verdict computed with a fixed rule (Ready, Needs clarification, Not ready), findings with a quote as evidence for each one, conditional findings, and prioritised questions for the business. It works in English and French and follows the language of your request.
 
-## What it does
+To get new versions automatically in the Claude app, add this GitHub repository as a marketplace in Customize, Plugins, and turn on automatic sync.
 
-Attach a document and simply ask "review this spec". The plugin:
+The plugin contains only text instructions and checklists. It runs no code, calls no external service and sends no data outside your conversation with Claude. Regulatory points are a reminder, not legal advice.
 
-1. **Infers the context** from the document (type, industry, actors, audience) and states its assumptions, without making you fill in a form.
-2. **Applies the checklist for the document type**: INVEST for user stories; structural elements and control points for functional specifications, use cases and requirements documents (BRD, RFP); plus cross-cutting checks (undefined terms, contradictions, broken references, unmeasurable wording).
-3. **Quotes the passage for every finding**, or states that an element is missing. No finding without evidence.
-4. **Separates certain findings from conditional ones**, which depend on context that isn't confirmed.
-5. **Computes the verdict with a fixed rule** (Ready / Needs clarification / Not ready) from the number of blocking and major findings, instead of a score out of 100 guessed by the model.
-6. **Writes the questions to ask the business**, prioritised and linked to the findings.
-
-The report is delivered as a document. If you provide a Word file and ask for it, findings can be added as comments in a copy of the file.
-
-## Installation
-
-- **Claude app**: add the plugin from the plugin directory by searching for "BA Agent".
-- **Automatic updates**: in Customize, Plugins, add the marketplace sergemoufarrege/ba-agent-relecture and turn on automatic sync.
-
-## Tailor it to your organisation
-
-- fiche-projet-modele.md (in the skill folder): project context (glossary, actors, systems, decisions), so you don't repeat it for every review.
-- referentiel-organisation.md (in the skill folder): your templates, conventions and internal rules, which are added to the checklists and take precedence over them.
-
-The instructions and checklists are written in French; they apply equally to English documents.
-
-## Data handling
-
-The plugin contains only text instructions and checklists. It runs no scripts, calls no external service and sends no data anywhere other than your conversation with Claude. Regulatory points are a reminder, not legal advice. See PRIVACY.md in this repository.
-
-## Licence
-
-Creative Commons BY-NC-SA 4.0: free to use, adapt and share for non-commercial purposes, with attribution and under the same terms. For commercial use, tailoring to your organisation or support, contact the author.
-
----
+Licence: Creative Commons BY-NC-SA 4.0, free for non-commercial use with attribution and under the same terms. For commercial use, contact the author.
 
 ## Français
 
-Un relecteur senior pour vos documents fonctionnels, avant qu'ils partent chez les développeurs, les testeurs ou un prestataire. Il repère ce qui obligera le destinataire à deviner, à revenir poser des questions ou à refaire du travail.
+Relit vos documents fonctionnels avant remise : user stories, spécifications fonctionnelles, use cases et cahiers des charges. Joignez un document et demandez « relis cette spec ».
 
-Fonctionne en **français et en anglais** : le rapport suit la langue de votre demande.
+Le rapport donne le contexte retenu et les hypothèses, un verdict calculé par règle fixe (Prêt, À clarifier, Non prêt), des constats appuyés chacun par une citation, des constats conditionnels et les questions à poser au métier, par priorité. Il fonctionne en français et en anglais et suit la langue de votre demande.
 
-### Ce que fait le plugin
+Pour recevoir les nouvelles versions automatiquement dans l'app Claude, ajoutez ce dépôt GitHub comme marketplace dans Personnaliser, Plugins, et activez la synchronisation automatique.
 
-Joignez un document et demandez simplement « relis cette spec ». Le plugin :
+Le plugin ne contient que des instructions et des grilles en texte. Il n'exécute aucun code, n'appelle aucun service externe et n'envoie aucune donnée en dehors de votre conversation avec Claude. Les points réglementaires sont un aide-mémoire, pas un avis juridique.
 
-1. **Reconstitue le contexte** à partir du document (type, secteur, acteurs, destinataire) et affiche ses hypothèses, sans vous imposer un formulaire.
-2. **Applique la grille adaptée au type de document** : INVEST pour les user stories, éléments structurels et points de contrôle pour les spécifications fonctionnelles, les use cases et les cahiers des charges, plus des contrôles transverses (termes non définis, contradictions, références orphelines, qualificatifs non mesurables).
-3. **Cite le passage concerné pour chaque constat**, ou indique qu'un élément est absent. Aucun constat sans preuve.
-4. **Sépare les constats certains des constats conditionnels**, qui dépendent d'une information de contexte non confirmée.
-5. **Calcule un verdict par règle fixe** (Prêt / À clarifier / Non prêt) à partir du nombre de constats bloquants et majeurs, et non une note sur 100 estimée par le modèle.
-6. **Rédige les questions à poser au métier**, priorisées et reliées aux constats.
-
-Le rapport est livré sous forme de document. Si vous fournissez un fichier Word et le demandez, les constats peuvent être ajoutés en commentaires dans une copie du fichier.
-
-### Installation
-
-- **Dans l'app Claude** : ajoutez le plugin depuis le répertoire des plugins, en cherchant « BA Agent ».
-- **Mises à jour automatiques** : dans Personnaliser, Plugins, ajoutez la marketplace sergemoufarrege/ba-agent-relecture et activez la synchronisation automatique.
-
-### Adapter à votre organisation
-
-- fiche-projet-modele.md (dans le dossier de la skill) : le contexte d'un projet (glossaire, acteurs, systèmes, décisions), pour ne pas le redonner à chaque relecture.
-- referentiel-organisation.md (dans le dossier de la skill) : vos modèles, conventions et règles internes, qui s'ajoutent aux grilles et priment sur elles.
-
-### Données et fonctionnement
-
-Le plugin ne contient que des instructions et des grilles en texte. Il n'exécute aucun script, n'appelle aucun service externe et n'envoie aucune donnée ailleurs que dans votre conversation avec Claude. Les points réglementaires sont un aide-mémoire et ne constituent pas un avis juridique.
-
-Politique de confidentialité : voir PRIVACY.md dans ce dépôt.
-
-### Licence
-
-Creative Commons BY-NC-SA 4.0 : utilisation, adaptation et partage libres à des fins non commerciales, avec attribution et partage dans les mêmes conditions. Pour un usage commercial, une adaptation à votre organisation ou un accompagnement, contactez l'auteur.
+Licence : Creative Commons BY-NC-SA 4.0, utilisation libre à des fins non commerciales, avec attribution et partage dans les mêmes conditions. Pour un usage commercial, contactez l'auteur.
